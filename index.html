@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Golden Promise · Dilini &amp; Budhwin · 2027</title>
+<meta name="description" content="A personalised wedding invitation for Dilini and Budhwin, 2027.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400&family=Noto+Serif+Sinhala:wght@400;600&family=Noto+Sans+Sinhala:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="gate" role="dialog" aria-labelledby="gt">
+  <svg class="lake" viewBox="0 0 400 120" aria-hidden="true"><path d="M0 90 L60 50 L110 80 L170 35 L240 85 L300 55 L400 90 V120 H0Z" fill="#B08D57" opacity=".18"/><path d="M0 100 Q100 90 200 100 T400 100" stroke="#B08D57" fill="none" opacity=".5"/><path d="M0 108 Q100 98 200 108 T400 108" stroke="#B08D57" fill="none" opacity=".3"/></svg>
+  <div class="mono" aria-hidden="true">D<i>&amp;</i>B</div>
+  <p class="eyebrow" id="g-title"></p><h1 id="gt"></h1>
+  <p class="names">DILINI &amp; BUDHWIN</p><p class="year">2027</p>
+  <p class="quote"><span id="g-o1"></span><br><span id="g-o2"></span></p>
+  <p class="ask" id="g-ask"></p>
+  <div class="btns"><button class="btn gold" id="g-music"></button><button class="btn" id="g-silent"></button></div>
+  <div class="langs"><button data-l="en" class="lg">EN</button><button data-l="si" class="lg">සිං</button></div>
+</div>
+<main id="main" hidden>
+  <header class="hero"><div class="mono" aria-hidden="true">D<i>&amp;</i>B</div><p class="eyebrow" id="h-title"></p><h2 id="h-tag"></h2><p class="lede" id="h-intro"></p><span class="scrollcue" aria-hidden="true">⌄</span></header>
+  <div id="story"></div>
+  <section class="proposal reveal" id="proposal"><p class="eyebrow" id="p-k"></p><h2 id="p-h"></h2><p id="p-t"></p>
+    <figure class="frame glow"><img id="p-img" loading="lazy" alt=""></figure>
+    <div class="pair"><img id="p-d1" loading="lazy" alt=""><img id="p-d2" loading="lazy" alt=""></div></section>
+  <section class="forever reveal"><p class="eyebrow" id="f-k"></p><h2 id="f-h"></h2><p id="f-t"></p><p class="now" id="f-now"></p></section>
+  <section class="invite reveal" id="invite"><div class="mono sm" aria-hidden="true">D<i>&amp;</i>B</div><p class="eyebrow" id="i-next"></p><h2>DILINI &amp; BUDHWIN</h2><p class="year">2027</p>
+    <p class="dear" id="i-dear"></p><p class="invtext" id="i-text"></p><p class="seats" id="i-seats"></p>
+    <div class="cd" id="cd" aria-live="off"></div><p class="cdmsg" id="cd-msg"></p></section>
+  <section class="details reveal"><h3 id="d-h"></h3><div class="cols"><div><h4 id="d-cer"></h4><p id="d-cerT"></p></div><div><h4 id="d-rec"></h4><p id="d-recT"></p></div></div><dl id="d-list"></dl></section>
+  <section class="venue reveal"><h3 id="v-h"></h3><p class="vn">Mapakada Village Hotel</p><p id="v-place"></p><a class="btn gold" id="v-map" target="_blank" rel="noopener"></a></section>
+  <section class="rsvp reveal"><h3 id="r-h"></h3><p id="r-t"></p><div class="btns"><a class="btn gold" id="r-form" target="_blank" rel="noopener"></a><a class="btn" id="r-wa" target="_blank" rel="noopener"></a></div></section>
+  <footer class="thanks reveal"><p id="t1"></p><p class="big" id="t2"></p><p id="t3"></p><p class="eyebrow" id="t-love"></p><h2>DILINI &amp; BUDHWIN</h2><p class="year">2027</p></footer>
+</main>
+<div id="dock" hidden>
+  <div class="langs"><button data-l="en" class="lg">EN</button><button data-l="si" class="lg">සිං</button></div>
+  <button id="mbtn" class="mbtn" aria-pressed="false"><span class="disc" aria-hidden="true">♪</span><span class="wave" aria-hidden="true"><b></b><b></b><b></b></span><span class="sr" id="mlabel"></span></button>
+  <button id="top" class="mbtn" aria-label="Back to top">↑</button>
+</div>
+<audio id="aud" loop preload="none"></audio>
+<script src="config.js"></script><script src="app.js"></script></body></html>

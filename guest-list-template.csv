@@ -1,0 +1,5 @@
+guest_id,display_name,group_type,invited_count,language,relationship,custom_greeting
+G001,Sunil,individual,1,en,friend,
+G002,Sunil and Nimali,couple,2,en,colleague,
+G003,The Perera Family,family,4,en,relative,
+G004,චූටි අයියේ,individual,1,si,relative,
